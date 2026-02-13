@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dawood ❤️ Hira</title>
+
+<!-- Urdu Calligraphy Font -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  min-height:100vh;
+  background:linear-gradient(135deg,#8fd1ff,#b3e0ff);
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  padding:20px 0;
+  overflow-x:hidden;
+  color:#fff;
+  font-family:'Times New Roman', serif;
+}
+
+.card{
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(14px);
+  border-radius:25px;
+  padding:25px;
+  text-align:center;
+  box-shadow:0 25px 50px rgba(0,0,0,0.25);
+  max-width:760px;
+  width:95%;
+}
+
+h1{font-size:clamp(1.8rem,5vw,2.6rem)}
+h2{font-size:clamp(1.1rem,4vw,1.4rem)}
+h3{font-size:1.4rem}
+
+.buttons{
+  display:flex;
+  gap:15px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+button{
+  padding:12px 26px;
+  font-size:1.1rem;
+  border-radius:30px;
+  border:none;
+  cursor:pointer;
+  font-family:'Times New Roman', serif;
+}
+
+#yesBtn{background:#ff2f6e;color:#fff}
+#noBtn{background:#fff;color:#ff2f6e;position:relative}
+
+.message{
+  display:none;
+  font-size:1.6rem;
+  margin-top:20px;
+  color:#fff;
+}
+
+.heart{
+  font-size:55px;
+  animation:beat 1.2s infinite;
+}
+
+#urduContent{display:none;margin-top:30px}
+
+.poetry{
+  background:rgba(255,255,255,0.22);
+  padding:22px;
+  border-radius:20px;
+  margin-top:20px;
+  line-height:2.5;
+  font-size:18px;
+  font-family:'Noto Nastaliq Urdu', serif;
+  direction:rtl;
+  color:#fff;
+}
+
+.soft-blue{
+  color:#b3e0ff;
+  text-shadow:0 0 12px rgba(179,224,255,0.9);
+}
+
+.gifs img{
+  width:120px;
+  margin:10px;
+}
+
+.confetti{
+  position:fixed;
+  width:8px;
+  height:8px;
+  top:-10px;
+  animation:fall linear infinite;
+}
+
+.heart-float{
+  position:fixed;
+  font-size:24px;
+  z-index:999;
+  opacity:0.8;
+  animation:float linear infinite;
+}
+
+@keyframes fall{
+  to{transform:translateY(110vh) rotate(360deg)}
+}
+@keyframes beat{
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.25)}
+}
+@keyframes float{
+  0%{transform:translateY(0) translateX(0) rotate(0deg)}
+  50%{transform:translateY(-50px) translateX(20px) rotate(180deg)}
+  100%{transform:translateY(-100px) translateX(-20px) rotate(360deg)}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>DAWOOD 💘</h1>
+<h2>Will you be my Valentine?</h2>
+
+<div class="buttons">
+  <button id="yesBtn">Yes 🤍</button>
+  <button id="noBtn">No 💔</button>
+</div>
+
+<!-- Typing message -->
+<div class="message" id="loveMessage"></div>
+
+<!-- Extra content after YES -->
+<div id="urduContent">
+
+<div class="heart">🤍</div>
+<h3>Happy Valentine’s Day 💌</h3>
+
+
+
+<!-- POETRY -->
+<div class="poetry">
+
+میری جاں کی دعا ہے تیری محبت میں</span><br>
+میری دنیا کی وفا ہے تیری محبت میں</span><br><br>
+
+Meri jaan ki dua hai teri mohabbat mein</span><br>
+Meri duniya ki wafa hai teri mohabbat mein</span>
+
+<br><br>
+
+دل کی ہر اضطراب ہے تیری محبت میں</span><br>
+روح کی ہر شتاب ہے تیری محبت میں</span><br><br>
+
+Dil ki har iztirab hai teri mohabbat mein</span><br>
+Rooh ki har shitaab hai teri mohabbat mein</span>
+
+<br><br>
+
+وصل کی آرزو، ہجر کی بے کراں ساعتیں<br>
+وقت کا ہر عذاب ہے تیری محبت میں</span><br><br>
+
+Wasl ki aarzoo, hijr ki be-karaan sa’atain<br>
+Waqt ka har azaab hai teri mohabbat mein</span>
+
+<br><br>
+
+فاصلے جسم و جاں کو جدا کر گئے لیکن<br>
+دل کا سب انس و خواب ہے تیری محبت میں</span><br><br>
+
+Faaslay jism-o-jaan ko juda kar gaye lekin<br>
+Dil ka sab uns-o-khwaab hai teri mohabbat mein</span>
+
+<br><br>
+
+تیری باتوں میں چھپی ہے دل کی شگفتگی<br>
+میری ہر ایک لطافت ہے تیری محبت میں</span><br><br>
+
+Teri baaton mein chhupi hai dil ki shaguftagi<br>
+Meri har aik lataafat hai teri mohabbat mein</span>
+
+<br><br>
+
+تیری گفتار، تیرا جمال و ادا کی چمک<br>
+حسن کی ہر تجلی ہے تیری محبت میں</span><br><br>
+
+Teri guftaar, tera jamaal-o-ada ki chamak<br>
+Husn ki har tajalli haiteri mohabbat mein</span>
+
+<br><br>
+
+تیرا اندازِ خندہ، تری شوخ چشموں کا نور<br>
+زندگی کا شباب ہے تیری محبت میں</span><br><br>
+
+Tera andaaz-e-khanda, teri shokh chashmon ka noor<br>
+Zindagi ka shabaab haiteri mohabbat mein</span>
+
+<br><br>
+
+"حرا" کو مل گیا ہے سکونِ دل و جاں کا راہ<br>
+اس کا کل انتخاب ہے تیری محبت میں</span><br><br>
+
+"Hira" ko mil gaya hai sukoon-e-dil-o-jaan ka raah<br>
+Us ka kul intikhaab hai teri mohabbat mein</span>
+
+</div>
+
+<h3>💞 Days Together</h3>
+<p id="days"></p>
+
+<p>My husband. My forever 🤍</p>
+<p>29 • 06 • 2024</p>
+
+<!-- Background music -->
+<audio id="bgMusic" loop>
+  <source src="https://cdn.pixabay.com/audio/2022/10/30/audio_7f3c4c7b8f.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+</div>
+
+<script>
+const noBtn=document.getElementById("noBtn");
+const yesBtn=document.getElementById("yesBtn");
+const message=document.getElementById("loveMessage");
+const urdu=document.getElementById("urduContent");
+const music=document.getElementById("bgMusic");
+
+const text="🎉 Congratulations DAWOOD!\nYou are officially the Valentine of HIRA ❤️";
+
+noBtn.onmouseover=()=>noBtn.style.transform=`translate(${Math.random()*200-100}px,${Math.random()*150-75}px)`;
+
+yesBtn.onclick=()=>{
+  typeWriter();
+  urdu.style.display="block";
+  launchConfetti();
+  createFloatingHearts();
+  calculateDays();
+  music.volume=0.4;
+  music.play();
+};
+
+let i=0;
+function typeWriter(){
+  message.style.display="block";
+  if(i<text.length){
+    message.innerHTML+=text.charAt(i)==="\n"?"<br>":text.charAt(i);
+    i++;
+    setTimeout(typeWriter,50);
+  }
+}
+
+function calculateDays(){
+  const start=new Date("2024-06-29");
+  const now=new Date();
+  const diff=Math.floor((now-start)/(1000*60*60*24));
+  document.getElementById("days").innerHTML=`We have been together for ${diff} beautiful days 🤍`;
+}
+
+function launchConfetti(){
+  for(let i=0;i<120;i++){
+    const c=document.createElement("div");
+    c.className="confetti";
+    c.style.left=Math.random()*100+"vw";
+    c.style.backgroundColor=["#8fd1ff","#b3e0ff","#fff"][Math.floor(Math.random()*3)];
+    c.style.animationDuration=Math.random()*3+2+"s";
+    document.body.appendChild(c);
+    setTimeout(()=>c.remove(),5000);
+  }
+}
+
+function createFloatingHearts(){
+  const colors=["#8fd1ff","#b3e0ff","#fff"];
+  for(let i=0;i<20;i++){
+    const h=document.createElement("div");
+    h.className="heart-float";
+    h.innerHTML="💙";
+    h.style.left=Math.random()*100+"vw";
+    h.style.top=Math.random()*90+"vh";
+    h.style.fontSize=(20+Math.random()*20)+"px";
+    h.style.color=colors[Math.floor(Math.random()*colors.length)];
+    h.style.animationDuration=(4+Math.random()*4)+"s";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),8000);
+  }
+}
+</script>
+
+</body>
+</html>
